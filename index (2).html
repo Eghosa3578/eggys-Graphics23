@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eggy's Graphics | Portfolio</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #ffffff; 
+            color: #18181b; 
+        }
+        
+        /* Custom hover animations for project cards */
+        .project-card:hover .project-overlay { opacity: 1; }
+        .project-card:hover .project-image { transform: scale(1.03); }
+        .project-card:hover .project-text { transform: translateY(0); }
+        
+        .project-text { 
+            transform: translateY(1rem); 
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f4f4f5; }
+        ::-webkit-scrollbar-thumb { background: #d4d4d8; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #b91c1c; }
+    </style>
+</head>
+<body class="selection:bg-red-500/20 selection:text-red-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 bg-white/80 backdrop-blur-md border-b border-zinc-100">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+            
+            <!-- Logo Section using your ImgBB link -->
+            <a href="#" class="flex items-center">
+                <img src="https://i.ibb.co/JhzY5p8/20260331-084559.png" alt="Eggy's Graphics Logo" class="h-14 md:h-16 object-contain" />
+            </a>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-zinc-500">
+                <a href="#work" class="hover:text-zinc-900 transition-colors">Work</a>
+                <a href="#services" class="hover:text-zinc-900 transition-colors">Services</a>
+                <!-- Let's Talk button pointing to your exact WhatsApp -->
+                <a href="https://wa.me/2348110123184" target="_blank" class="text-white bg-red-700 hover:bg-red-800 px-6 py-2.5 rounded-full transition-colors shadow-lg shadow-red-700/20 flex items-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Let's Talk
+                </a>
+            </div>
+
+            <!-- Mobile Nav Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-zinc-900 hover:text-red-700 transition-colors">
+                <i id="menu-icon" data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-white pt-24 px-6 hidden flex-col gap-6 text-2xl font-bold">
+        <a href="#work" class="mobile-link text-left py-4 border-b border-zinc-100 text-zinc-600 hover:text-zinc-900">Work</a>
+        <a href="#services" class="mobile-link text-left py-4 border-b border-zinc-100 text-zinc-600 hover:text-zinc-900">Services</a>
+        <!-- Mobile Let's Talk button pointing to your exact WhatsApp -->
+        <a href="https://wa.me/2348110123184" target="_blank" class="mobile-link text-left py-4 text-red-700 flex items-center gap-3">
+            <i data-lucide="message-circle" class="w-6 h-6"></i> Let's Talk
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-20 md:pt-52 md:pb-32 px-6 md:px-12 max-w-7xl mx-auto flex flex-col justify-center min-h-[90vh]">
+        <div class="max-w-4xl">
+            <h2 class="text-red-700 font-bold tracking-widest uppercase mb-6 flex items-center gap-4 text-sm md:text-base">
+                <span class="w-12 h-[2px] bg-red-700 rounded-full"></span>
+                Eggy's Graphics
+            </h2>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[1.1] mb-8 text-zinc-900">
+                Cr8tive, <br/>
+                Sleek, <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-amber-600">
+                    Captivating.
+                </span>
+            </h1>
+            <p class="text-lg md:text-xl text-zinc-500 max-w-2xl leading-relaxed mb-12 font-medium">
+                I help brands tell their stories through bold, minimalist, and highly effective graphic design. From event flyers to full brand identities, let's make your brand stand out.
+            </p>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                <a href="#work" class="bg-zinc-900 text-white px-8 py-4 rounded-full font-semibold hover:bg-zinc-800 transition-colors flex items-center gap-2 shadow-xl shadow-zinc-900/20">
+                    View My Work <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="py-24 px-6 md:px-12 max-w-7xl mx-auto bg-zinc-50 rounded-[3rem]">
+        <div class="mb-16">
+            <h2 class="text-3xl md:text-5xl font-black tracking-tight mb-4 text-zinc-900">Selected Projects</h2>
+            <p class="text-zinc-500 text-lg font-medium">A showcase of my recent design work.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            
+            <!-- Project 1 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/DfHBvy1G/APRIL-PJ-034837.png" alt="Hello April Promo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Social Media Design</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Hello April Promo <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 2 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/fVwBCVK6/EGAH-TALKSHOW1-073402.png" alt="Talk-time Event" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Event Flyer</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Talk-time Event <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/3YFfCZQK/PJ-MARCH-052335.png" alt="PJ Exchange March" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Social Media Design</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        PJ Exchange Promo <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 4 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/nN4MrzN1/Esosa-Flyer2-062112.png" alt="Dr. Esosa Induction" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Induction Ceremony</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Dr. Esosa Jessica <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/q3pCvnRx/VICTORIA-Flyer-095600.png" alt="Dr. Victoria Induction" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Induction Ceremony</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Dr. Victoria Igiezeme <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 6 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/WWVX8Bz8/OLOENU-FLYER-031847.png" alt="Dr. Eze Oloenu" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Induction Ceremony</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Dr. Eze Oloenu <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/RpPwzZXz/Esosa-the-baller-Flyer2-032246.png" alt="Esosa The Baller" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Induction Ceremony</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Esosa The Baller <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 8 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/XxBGWBbR/February3-062959.png" alt="Dr. Kasim Divine" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Induction Ceremony</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Dr. Kasim Divine <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 9 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/6RL2Qpxw/Decembag-112857.png" alt="Decembag Promo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Social Media Design</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Decembag Promo <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 10 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/SXV5N390/Ruthie-final-111832.png" alt="Ruthie's Essence" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Promo Flyer</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        Ruthie's Essence Sales <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Project 11 -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white">
+                <img src="https://i.ibb.co/qMPMwm4T/PJ-Exchange-445-092003.png" alt="PJ Exchange 445" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Social Media Design</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        PJ Exchange Trade <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+            
+            <!-- Project 12 (Staggered down) -->
+            <div class="group relative overflow-hidden rounded-3xl aspect-[4/5] cursor-pointer project-card shadow-md bg-white md:mt-16">
+                <img src="https://i.ibb.co/ksjjPHhr/AJ-ventures-064540.png" alt="AJ Ventures" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 project-image" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 md:p-8 project-overlay">
+                    <span class="text-red-400 text-sm font-bold tracking-wider uppercase mb-2 project-text">Brand Identity</span>
+                    <h3 class="text-white text-2xl font-bold flex items-center gap-2 project-text delay-75">
+                        AJ Ventures <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                    </h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+            <div class="lg:col-span-1">
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight mb-6 text-zinc-900">Expertise</h2>
+                <p class="text-zinc-500 leading-relaxed text-lg mb-8 font-medium">
+                    I deliver high-quality graphic design services tailored to make your brand memorable and professional.
+                </p>
+            </div>
+            <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Service 1 -->
+                <div class="p-8 bg-white rounded-3xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-red-50 text-red-700 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-zinc-900">Brand Identity</h3>
+                    <p class="text-zinc-500">Logos, color palettes, and brand guidelines that define your core.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 bg-white rounded-3xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-red-50 text-red-700 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="layout" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-zinc-900">Print & Flyers</h3>
+                    <p class="text-zinc-500">Eye-catching flyers, banners, and print materials for your events or business.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 bg-white rounded-3xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-red-50 text-red-700 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-zinc-900">Social Media Design</h3>
+                    <p class="text-zinc-500">Engaging posts, banners, and digital asse
